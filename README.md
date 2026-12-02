@@ -1,265 +1,270 @@
 <div align="center">
 
-# DASTAK · دستک
+![DASTAK](https://img.shields.io/badge/DASTAK%20%C2%B7%20%D8%AF%D8%B3%D8%AA%DA%A9-064E3B?style=for-the-badge)
 
-### Explain the problem. Review the form. Take action.
+# Your voice. Your facts. Your next step.
 
-An Urdu-first AI assistant that turns spoken fraud reports into structured, citizen-approved complaints with trackable progress.
+### Urdu-first AI assistance for fraud reporting
 
-[![Backend checks](https://github.com/mugheeskhan5/we-in/actions/workflows/backend.yml/badge.svg?branch=main)](https://github.com/mugheeskhan5/we-in/actions/workflows/backend.yml)
-[![Frontend integration](https://github.com/mugheeskhan5/we-in/actions/workflows/frontend.yml/badge.svg?branch=main)](https://github.com/mugheeskhan5/we-in/actions/workflows/frontend.yml)
-![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
-![React](https://img.shields.io/badge/React-TypeScript-149ECA?logo=react&logoColor=white)
-![LangGraph](https://img.shields.io/badge/Workflow-LangGraph-14532D)
-![Database](https://img.shields.io/badge/Database-PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+Turn a spoken explanation into a structured complaint.  
+Review every detail. Control sharing. Track what happens next.
 
-**[Open Live Demo](https://dastak-web.onrender.com/login)** ·
-**[Deployment Guide](DEPLOYMENT.md)** ·
-**[Demo & Evaluation](DEMO_AND_EVALUATION.md)** ·
-**[API Contract](contracts/openapi.yaml)**
+[![Live Demo](https://img.shields.io/badge/%E2%96%B6_OPEN_LIVE_DEMO-10B981?style=for-the-badge&logo=render&logoColor=white)](https://dastak-web.onrender.com/login)
+[![Deployment Guide](https://img.shields.io/badge/DEPLOYMENT_GUIDE-F59E0B?style=for-the-badge&logo=readthedocs&logoColor=white)](DEPLOYMENT.md)
+[![API Contract](https://img.shields.io/badge/EXPLORE_THE_API-2563EB?style=for-the-badge&logo=swagger&logoColor=white)](contracts/openapi.yaml)
+
+[![Backend](https://github.com/mugheeskhan5/we-in/actions/workflows/backend.yml/badge.svg?branch=main)](https://github.com/mugheeskhan5/we-in/actions/workflows/backend.yml)
+[![Frontend](https://github.com/mugheeskhan5/we-in/actions/workflows/frontend.yml/badge.svg?branch=main)](https://github.com/mugheeskhan5/we-in/actions/workflows/frontend.yml)
+
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![React](https://img.shields.io/badge/React-149ECA?style=flat-square&logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-14532D?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+![Render](https://img.shields.io/badge/Render-000000?style=flat-square&logo=render&logoColor=white)
 
 </div>
 
+---
+
 > [!IMPORTANT]
-> **Hackathon prototype — simulated public services.**
+> **A working hackathon prototype with clearly labelled simulated public services.**
 > Dastak is not an official government portal. Identity checks, payment lookups,
-> reporting destinations and submission receipts are simulated and labelled.
-> Use synthetic information only.
+> reporting destinations and submission receipts are simulated. Use synthetic data only.
 
-## Why Dastak?
+## 🟢 The problem we solve
 
-Digital infrastructure is useful only when people can use it confidently.
+Public digital infrastructure exists—but language, complex forms and uncertainty
+can still prevent people from using it confidently.
 
-A citizen may be able to describe what happened but still struggle to understand
-a form, decide which details matter or determine where to report a suspected scam.
+**Dastak helps Urdu-speaking citizens report suspected online financial fraud,
+starting with what they can explain in their own words.**
 
-Dastak starts with that explanation. It helps the citizen organize the facts,
-review a prepared complaint in Urdu, approve what is shared and follow the case
-through human review.
-
-**Our focus:** helping Urdu-speaking citizens report suspected online financial fraud.
-
-| The barrier | How Dastak helps |
+| A citizen says… | Dastak helps them… |
 |---|---|
-| “I can explain it, but I cannot fill this form.” | Urdu voice input becomes structured suggestions for the complaint form. |
-| “I do not remember every detail.” | Unknown facts stay unknown; follow-up questions identify missing information. |
-| “I want to check what you understood.” | Editable facts, a prepared complaint and Urdu spoken review. |
-| “Who will receive my information?” | Named recipients, scoped consent and separate final submission approval. |
-| “What happens after I submit?” | Saved workflow progress, a simulated reference and case-status tracking. |
+| “I can explain what happened, but cannot fill this form.” | Turn an Urdu explanation into structured form suggestions. |
+| “I do not remember every detail.” | Preserve unknown facts and identify missing information. |
+| “I want to check what you understood.” | Correct the prepared complaint and hear an Urdu review. |
+| “Who will receive my information?” | Review recipients and explicitly approve sharing. |
+| “What happens after submission?” | Follow saved progress, references and human review. |
 
-## From a voice note to an actionable case
+## 🎙️ One explanation. A complete citizen journey.
 
-**Speak → Confirm facts → Review the form → Approve sharing → Submit → Track**
+> **Speak → Confirm → Review → Approve → Submit → Track**
 
-For example, a citizen says:
+A synthetic example:
 
 > مجھے واٹس ایپ پر امداد کا ایک جعلی پیغام ملا۔ میں نے پندرہ سو پاکستانی روپے بھیج دیے۔ مجھے واقعے کی درست تاریخ یاد نہیں۔
 
-Dastak proposes structured fields for the citizen to confirm:
-
-| Field | Proposed value |
+| Extracted field | Proposed value |
 |---|---|
-| Incident type | Fake aid scam |
+| Incident | Fake aid scam |
 | Platform | WhatsApp |
-| Amount | 1,500 |
-| Currency | PKR |
-| Incident date | Unknown — not invented |
+| Amount | **1,500 PKR** |
+| Date | **Unknown — not invented** |
 
-The citizen can correct these suggestions before applying them.
-A voice recording never authorizes filing by itself.
+The citizen chooses which suggestions to apply, corrects the facts and reviews
+the prepared complaint before authorizing submission.
 
-## What actually works
+**Speaking into the app does not authorize filing.**
 
-| Capability | What you can demonstrate |
-|---|---|
-| **Urdu voice assistance** | Record an explanation, review the transcript and listen to an Urdu summary. |
-| **AI-assisted form filling** | Extract facts into defined fields and explicitly apply confirmed suggestions. |
-| **Classification and follow-up** | Identify the reported incident category and surface missing or contradictory details. |
-| **Prepared complaint** | Review, correct and download the generated complaint before approval. |
-| **Approved tool workflow** | Run identity, payment, reporting and receipt steps against mock services. |
-| **Human assistance** | Request Helper guidance, receive a response and decide what to correct. |
-| **Officer processing** | Assign a case, request clarification, receive a response and record an outcome. |
-| **Consent controls** | Grant required sharing together and withdraw recipient access. |
-| **Private evidence** | Upload validated files and verify downloaded evidence using SHA-256. |
-| **Persistent progress** | Recover saved cases, workflow checkpoints and interrupted local drafts. |
-| **Audit and explainability** | Inspect routing reasons, rule versions, consent events and workflow actions. |
-| **Scoped API access** | Issue expiring, revocable API keys for authorized backend integrations. |
+## ✨ What you can try
 
-## Try the live demo
-
-**Application:** https://dastak-web.onrender.com/login
-
-A dedicated beta account can be provided upon request.
-
-<details>
-<summary><strong>Show demo accounts</strong></summary>
-
-| Role | Username | Access |
+| | Feature | Working behavior |
 |---|---|---|
-| Citizen | `demo-citizen-1` | Own complaints |
-| Citizen | `demo-citizen-2` | Separate citizen account |
-| Community Helper | `demo-helper` | Citizen-authorized assistance |
-| Financial Officer | `demo-officer-financial` | Assigned financial workspace cases |
-| Digital Safety Officer | `demo-officer-digital` | Assigned digital-safety workspace cases |
-| Admin | `demo-admin` | Governance, assignment and audit |
+| 🎙️ | **Urdu voice** | Speech-to-text, transcript review and Urdu spoken summaries. |
+| 📝 | **AI-assisted form filling** | Structured suggestions applied only after citizen confirmation. |
+| 🧠 | **Classification** | Incident categorization, confidence signals and follow-up questions. |
+| 📄 | **Prepared complaint** | Editable review and a downloadable complaint copy. |
+| 🔐 | **Citizen control** | Scoped sharing, withdrawal and separate final approval. |
+| ⚙️ | **Agent workflow** | Approved mock-service calls, saved checkpoints and receipt verification. |
+| 🤝 | **Helper assistance** | Explicit requests, acknowledgment and guidance. |
+| 🏛️ | **Officer review** | Assignment, clarification and recorded outcomes. |
+| 📎 | **Private evidence** | Validated uploads and SHA-256 integrity verification. |
+| 🧭 | **Explainability** | Routing reasons, rule versions and audit traces. |
+| 🔑 | **Integration access** | Scoped, expiring and revocable API keys. |
+| 💾 | **Saved progress** | Persistent cases, workflow recovery and local draft recovery. |
 
-**Shared password for the hosted demo:** `DemoPass1234!`
-
-These credentials are for the synthetic demonstration environment.
-Local installations use the password configured in `DASTAK_DEMO_PASSWORD`.
-
-</details>
-
-### A three-minute walkthrough
-
-1. Sign in as a Citizen and record a short synthetic Urdu complaint.
-2. Show the extracted facts and confirm selected form fields.
-3. Make a correction, review the prepared complaint and play its Urdu summary.
-4. Review recipients, grant sharing and explicitly authorize submission.
-5. Watch the saved workflow steps and open the verified simulated receipt.
-6. Return to the case to show its saved status.
-
-For the extended demonstration, switch to Admin for Officer assignment,
-then show clarification and resolution from the Officer and Citizen screens.
-
-> Free hosting can introduce a delay while the backend wakes up.
-> Provider-dependent AI features also require available Gemini quota.
-
-## Architecture
+## 🧩 How the pieces connect
 
 ```mermaid
 flowchart TD
-    Citizen["Citizen: Urdu voice or text"] --> UI["React interface"]
-    UI --> API["FastAPI: authentication and case services"]
+    A["🎙️ Urdu voice or text"] --> B["🧠 Gemini interpretation"]
+    B --> C["📝 Structured form suggestions"]
+    C --> D["👤 Citizen confirms and corrects"]
+    D --> E{"🔐 Consent and final approval"}
 
-    API --> AI["Gemini: transcription, extraction and classification"]
-    AI --> Review["Citizen review and correction"]
-    Review --> Approval["Consent and final approval"]
+    E -->|Approved| F["⚙️ LangGraph workflow"]
+    E -->|Not approved| G["💾 Keep the draft"]
 
-    Approval --> Graph["LangGraph: approved workflow"]
-    Graph --> Mock["Mock identity, payment and complaint APIs"]
-    Mock --> Receipt["Verified simulated receipt"]
+    F --> H["🧪 Mock identity, payment and reporting APIs"]
+    H --> I["🧾 Verified simulated receipt"]
+    I --> J["🏛️ Assignment and Officer review"]
 
-    API --> DB[("PostgreSQL: cases, consent and checkpoints")]
-    API --> Storage["Private evidence storage"]
-    API --> Speech["gTTS: Urdu spoken review"]
+    classDef citizen fill:#D1FAE5,stroke:#059669,color:#064E3B,stroke-width:2px;
+    classDef ai fill:#EDE9FE,stroke:#7C3AED,color:#4C1D95,stroke-width:2px;
+    classDef approval fill:#FEF3C7,stroke:#D97706,color:#78350F,stroke-width:2px;
+    classDef workflow fill:#DBEAFE,stroke:#2563EB,color:#1E3A8A,stroke-width:2px;
+    classDef service fill:#F1F5F9,stroke:#64748B,color:#0F172A,stroke-width:2px;
 
-    Receipt --> Human["Admin assignment and Officer review"]
+    class A,D,G citizen;
+    class B,C ai;
+    class E approval;
+    class F,I workflow;
+    class H,J service;
 ```
 
-**AI interprets the report. Backend rules enforce authority. The citizen controls submission.**
+> [!TIP]
+> **AI interprets. Backend rules enforce permissions. Citizens approve filing.
+> Officers determine case outcomes.**
 
-Gemini does not independently grant consent, choose unrestricted tools or
-determine a case outcome. LangGraph coordinates a defined, approved workflow;
-routing and access boundaries are enforced by backend services.
+LangGraph coordinates a defined workflow with durable backend checkpoints.
+The model does not independently grant consent, select unrestricted tools
+or resolve a citizen's case.
 
-## Human review is part of the workflow
+## 🚀 Try the live application
 
-| Role | Responsibility |
+### [Open Dastak →](https://dastak-web.onrender.com/login)
+
+**A dedicated beta account can be provided upon request.**
+
+<details>
+<summary><strong>🔓 Expand demo login details</strong></summary>
+
+| Role | Username |
 |---|---|
-| **Citizen** | Confirms facts, corrects the complaint, controls sharing and authorizes submission. |
-| **Community Helper** | Provides guidance after an explicit assistance request and access grant. |
-| **Admin** | Manages users, routing, API keys and matching Officer assignments. |
-| **Department Officer** | Reviews assigned cases, requests clarification and records outcomes. |
+| Citizen | `demo-citizen-1` |
+| Citizen — alternate | `demo-citizen-2` |
+| Community Helper | `demo-helper` |
+| Financial Officer | `demo-officer-financial` |
+| Digital Safety Officer | `demo-officer-digital` |
+| Admin | `demo-admin` |
 
-A Helper's note does not change the citizen's statement or authorize filing.
-Admin privileges do not automatically expose private evidence or bypass consent.
+**Hosted demo password:** `DemoPass1234!`
 
-### When does the system stop?
+Use synthetic data only. Local installations use the password configured
+in `DASTAK_DEMO_PASSWORD`.
 
-Readiness uses four weighted signals:
+</details>
+
+### A three-minute demonstration
+
+1. **Explain:** record a short Urdu complaint.
+2. **Confirm:** inspect the transcript and apply selected form suggestions.
+3. **Review:** correct a detail, inspect the prepared complaint and play its Urdu summary.
+4. **Approve:** review recipients, grant sharing and authorize submission.
+5. **Track:** inspect workflow progress and the verified simulated receipt.
+
+For a longer demonstration, show Admin assignment followed by Officer
+clarification and case resolution.
+
+> [!NOTE]
+> Free hosting may take time to wake up. AI features require available provider quota.
+
+## 👥 Four roles, clear responsibilities
+
+| Role | What they control |
+|---|---|
+| **Citizen** | Their facts, complaint, sharing permissions and final submission approval. |
+| **Community Helper** | Guidance on explicitly shared information after an assistance request. |
+| **Admin** | Users, routing rules, API keys, assignment metadata and audit views. |
+| **Officer** | Review and outcomes for assigned cases within the permitted workspace. |
+
+A Helper's response does not silently amend the citizen's statement.
+Admin privileges do not automatically bypass consent or expose private evidence.
+
+### 🛑 When the workflow pauses
+
+Readiness combines:
 
 | Signal | Weight |
 |---|---:|
-| Classification confidence | 35% |
-| Required-field completeness | 30% |
-| Consistency | 20% |
-| Matching routing rule | 15% |
+| Classification confidence | **35%** |
+| Required-field completeness | **30%** |
+| Consistency | **20%** |
+| Matching routing rule | **15%** |
 
-- **Human review:** unresolved contradictions, a possible duplicate, an unsupported
-  or unclear category, no matching route, or a readiness score below **0.60**.
+- **Human review:** unresolved contradictions, possible duplicates, unsupported
+  or unclear categories, no matching route, or a readiness score below **0.60**.
 - **More information:** otherwise, missing required information or a score below **0.85**.
-- **Citizen review:** a score of at least **0.85**, complete required information
-  and no blocking conditions.
+- **Citizen review:** complete required information, no blocking conditions
+  and a score of at least **0.85**.
 
-These are prototype policy thresholds, not calibrated probabilities of correctness.
-Even a high score does not bypass citizen approval.
-Helper assignment is requested explicitly rather than triggered silently.
+These are prototype policy thresholds, not calibrated accuracy probabilities.
+Helper assistance requires an explicit request and permission.
+No score removes the need for final citizen approval.
 
-## Designed for controlled integrations
+## 🔑 Built for controlled API access
 
 Administrators can issue API keys with selected scopes, an expiry and immediate revocation.
 
-External applications call documented endpoints using the `X-API-Key` header.
-Scopes restrict the operations a key may perform; associated user permissions,
-case access and applicable consent checks still apply.
+Authorized external applications use the documented request format and
+the `X-API-Key` header to call Dastak's backend services.
 
-This provides a foundation for authorized partner integrations.
-**Issuing a key does not establish a connection to NADRA, Raast or another public platform.**
-Production integrations require authorization and agreed service contracts.
+**Key scopes, associated user permissions, case access and applicable citizen
+consent still govern every operation.**
 
-See [API Keys & Audit](backend/API_KEYS_AND_AUDIT.md).
+This is a foundation for partner integrations. It does not establish a live
+connection to NADRA, Raast or another public platform.
 
-## Engineering checks
+[Read about API keys and audit →](backend/API_KEYS_AND_AUDIT.md)
 
-The deployment-audit version passed:
+## 🧪 Tested across the stack
 
-| Verification | Result |
-|---|---:|
-| SQLite backend regression | **406 passed**, 13 PostgreSQL-only tests skipped |
-| PostgreSQL backend regression | **419 passed** |
+![Backend tests](https://img.shields.io/badge/PostgreSQL_tests-419_passed-059669?style=for-the-badge)
+![Browser tests](https://img.shields.io/badge/Browser_workflows-23_passed-2563EB?style=for-the-badge)
+![Deployment tests](https://img.shields.io/badge/Frontend_config_tests-11_passed-7C3AED?style=for-the-badge)
+
+**Deployment-audit snapshot:**
+
+| Check | Result |
+|---|---|
+| SQLite regression | **406 passed**, 13 PostgreSQL-only tests skipped |
+| PostgreSQL regression | **419 passed** |
 | Browser integration workflows | **23 passed** |
 | Frontend deployment configuration | **11 passed** |
-| Production frontend build | Passed |
-| Backend lint and formatting | Passed |
-| Docker migration, seed and startup | Passed |
-| Non-root evidence storage and audio decoder | Passed |
+| Production frontend build | ✅ Passed |
+| Backend lint and formatting | ✅ Passed |
+| Docker migration, seed and startup | ✅ Passed |
+| Non-root evidence storage and audio decoder | ✅ Passed |
 
-Counts are a snapshot of the deployment audit, not a live coverage measurement.
-The workflow badges above show the current `main` status.
-Frontend lint completes with existing warnings.
-
-The backend suites cover API behavior, migrations, contracts, role boundaries,
-consent, evidence access, submission recovery and duplicate protection.
-Browser tests exercise integrated user workflows with isolated synthetic fixtures.
+The counts above describe the audited version; the CI badges at the top show
+current workflow status. Frontend lint completes with existing warnings.
 
 ### AI evaluation
 
-The repository includes **36 labelled synthetic cases** across English, Urdu and Roman Urdu.
+A separate **36-case synthetic evaluation set** covers English, Urdu and Roman Urdu.
 
-Cases cover unknown facts, payment references, contradictions, impersonation,
-phishing, out-of-scope requests and hostile instructions embedded in scam text.
+It includes missing facts, contradictions, exact references, phishing,
+impersonation, out-of-scope requests and hostile instructions inside scam text.
 
-The evaluation reports critical-field agreement, unknown preservation,
-classification, handling, timing and provider failures separately.
-It is available as a CLI and JSON report.
+The CLI produces JSON reports for field agreement, unknown preservation,
+classification, handling, timing and provider failures.
 
-See [Demo & Evaluation](DEMO_AND_EVALUATION.md) for commands and methodology.
+[Explore the evaluation methodology →](DEMO_AND_EVALUATION.md)
 
-## Technology
+## 🛠️ Technology
 
-| Layer | Stack | Purpose |
-|---|---|---|
-| Frontend | React, TypeScript, Vite, Tailwind CSS | Bilingual, role-based user interface |
-| Backend | FastAPI, Pydantic | Documented APIs and structured validation |
-| AI interpretation | Gemini | Urdu transcription, extraction and classification |
-| Spoken review | gTTS | Urdu text-to-speech |
-| Workflow | LangGraph | Approved steps and saved execution progress |
-| Persistence | PostgreSQL, SQLAlchemy, Alembic | Cases, permissions and schema migrations |
-| Hosted storage | Supabase private Storage | Persistent private evidence |
-| Deployment | Render, Docker | Static frontend and backend service |
-| Verification | pytest, Playwright, Ruff, GitHub Actions | Regression, browser and deployment checks |
+| Layer | Technologies |
+|---|---|
+| **Interface** | React · TypeScript · Vite · Tailwind CSS |
+| **Backend** | FastAPI · Pydantic |
+| **AI** | Gemini for transcription, extraction and classification |
+| **Speech** | gTTS for Urdu spoken review |
+| **Workflow** | LangGraph |
+| **Database** | PostgreSQL · SQLAlchemy · Alembic |
+| **Private evidence** | Supabase Storage |
+| **Deployment** | Render · Docker |
+| **Verification** | pytest · Playwright · Ruff · GitHub Actions |
 
-## Run locally
+## 💻 Run locally
 
-### Prerequisites
+**Requirements:** Docker Desktop with Compose, Node.js 24 and npm.
+Python 3.12 is used for backend development outside Docker.
 
-- Docker Desktop with Docker Compose
-- Node.js 24 and npm
-- A Gemini key and an available model for AI features
-- Python 3.12 for backend development outside Docker
-
-### 1. Configure the backend
+### 1. Configure
 
 From the repository root:
 
@@ -268,16 +273,16 @@ if (-not (Test-Path .env)) { Copy-Item .env.example .env }
 python -c "import secrets; print(secrets.token_urlsafe(48))"
 ```
 
-Set these values in `.env`:
+Configure `.env` with:
 
-- A unique JWT secret using the generated value
-- A URL-safe PostgreSQL password
-- `DASTAK_DEMO_PASSWORD` with at least 12 characters
-- Your Gemini API key and available model
+- The generated JWT secret.
+- A URL-safe PostgreSQL password.
+- A demo password of at least 12 characters.
+- Your Gemini key and an available model.
 
-Keep credentials out of commits. Preserve existing environment values when updating.
+Preserve existing environment values when updating an established installation.
 
-### 2. Start and seed
+### 2. Start the backend
 
 ```powershell
 docker compose up --build -d
@@ -285,7 +290,7 @@ docker compose run --rm api python -m app.seed
 docker compose exec api python -m app.release_check
 ```
 
-Compose starts PostgreSQL and applies migrations before the API starts.
+Compose waits for PostgreSQL and applies migrations.
 Seeding preserves existing accounts and passwords.
 
 ### 3. Start the frontend
@@ -299,37 +304,14 @@ npm ci
 npm run dev -- --host 127.0.0.1 --port 5173 --strictPort
 ```
 
-| Service | Local URL |
+| Service | URL |
 |---|---|
 | Application | http://127.0.0.1:5173/login |
 | API documentation | http://localhost:8000/docs |
 | Readiness | http://localhost:8000/api/v1/health/ready |
 
-Local accounts use your configured `DASTAK_DEMO_PASSWORD`.
-Rerunning the seed does not reset an existing password.
-
-## Deploy
-
-The repository includes a Render Blueprint in [`render.yaml`](render.yaml).
-
-The hosted configuration uses:
-
-- A static frontend and Docker API on Render
-- Supabase PostgreSQL
-- A private Supabase evidence bucket
-- Server-side Gemini and storage credentials
-- Exact HTTPS origins for frontend access
-
-Follow **[DEPLOYMENT.md](DEPLOYMENT.md)** for setup, environment variables,
-acceptance checks, backups and rollback.
-
-The primary repository is [mugheeskhan5/we-in](https://github.com/mugheeskhan5/we-in).
-The deployment fork is [Abdullahs18/we-in](https://github.com/Abdullahs18/we-in).
-
-## Verification commands
-
 <details>
-<summary><strong>Backend checks</strong></summary>
+<summary><strong>🧰 Expand verification commands</strong></summary>
 
 From an activated Python 3.12 environment in `backend`:
 
@@ -339,16 +321,6 @@ python -m pytest -q
 ruff check app migrations tests
 ruff format --check app migrations tests
 ```
-
-For PostgreSQL verification, configure `TEST_DATABASE_URL` against a dedicated,
-disposable test database. Tests apply and downgrade migrations.
-
-**Never point the test suite at an application database containing wanted data.**
-
-</details>
-
-<details>
-<summary><strong>Frontend and browser checks</strong></summary>
 
 From `hackathon frontend`:
 
@@ -360,49 +332,67 @@ npx playwright install chromium --only-shell
 npm run test:e2e
 ```
 
-The browser suite starts isolated API and storage fixtures.
-It also requires the backend development dependencies and a Python interpreter
+Browser tests require the backend development dependencies and a Python interpreter
 available to the test runner.
+
+PostgreSQL tests use `TEST_DATABASE_URL` and apply/downgrade migrations.
+Use a dedicated disposable test database, never a database containing wanted data.
 
 </details>
 
-## Prototype boundaries
+## ☁️ Deploy from the repository
 
-| Available today | Outside this prototype |
+[`render.yaml`](render.yaml) defines the static frontend and Docker backend.
+
+The hosted setup uses Supabase PostgreSQL and private evidence storage.
+Credentials are configured in hosting dashboards, not committed to the repository.
+
+**[Follow the complete deployment guide →](DEPLOYMENT.md)**
+
+| Repository | Purpose |
 |---|---|
-| Assisted filling of Dastak complaint forms | Arbitrary external government-form automation |
-| Mock identity, payment and reporting APIs | Authorized live government integrations |
+| [mugheeskhan5/we-in](https://github.com/mugheeskhan5/we-in) | Primary source repository |
+| [Abdullahs18/we-in](https://github.com/Abdullahs18/we-in) | Deployment fork |
+
+## 📍 Prototype scope
+
+| Implemented | Future work |
+|---|---|
+| Dastak complaint form assistance | Additional public-service and external forms |
+| Mock public-service APIs | Authorized live integrations |
 | Structured extraction and classification | Official-source RAG |
-| Private evidence upload and integrity checks | OCR, QR verification and forgery detection |
+| Private evidence and integrity checks | OCR, QR and forgery detection |
 | Local draft recovery and reconnect syncing | Full offline-first synchronization |
-| Duplicate-review and contradiction checks | Trained payment-anomaly detection |
-| CLI/JSON evaluation reports | Dedicated evaluation dashboard |
+| Contradiction and duplicate-review checks | Trained payment-anomaly detection |
+| CLI and JSON evaluation reports | Dedicated evaluation dashboard |
 
 All implemented features work in our tested scenarios.
-AI output still requires review, and provider-dependent features require network
-access and available quota.
+AI output requires human review; provider-dependent features require connectivity
+and available quota.
 
-## Documentation
+## 📚 Documentation
 
-| Guide | Contents |
+| Guide | What it covers |
 |---|---|
-| [Deployment](DEPLOYMENT.md) | Hosting, credentials, persistence, backups and rollback |
-| [Demo & Evaluation](DEMO_AND_EVALUATION.md) | Full-role demo and AI evaluation |
+| [Deployment](DEPLOYMENT.md) | Hosting, persistence, credentials, backups and rollback |
+| [Demo & Evaluation](DEMO_AND_EVALUATION.md) | Demonstration and AI evaluation |
 | [Integration](INTEGRATION.md) | Frontend/backend integration |
-| [Integrated Voice](backend/INTEGRATED_VOICE.md) | Complaint voice workflow |
-| [Evidence](backend/EVIDENCE.md) | Uploads, integrity and access |
-| [Submission](backend/SUBMISSION.md) | Approval, workflow and recovery |
+| [Integrated Voice](backend/INTEGRATED_VOICE.md) | Urdu complaint workflow |
+| [Evidence](backend/EVIDENCE.md) | Private uploads and integrity |
+| [Submission](backend/SUBMISSION.md) | Approval, checkpoints and recovery |
 | [Officer Review](backend/OFFICER_REVIEW.md) | Clarification and case outcomes |
-| [API Keys & Audit](backend/API_KEYS_AND_AUDIT.md) | Scoped integration access and traces |
-| [API Contract](contracts/openapi.yaml) | Canonical endpoint definitions |
+| [API Keys & Audit](backend/API_KEYS_AND_AUDIT.md) | Integration access and audit traces |
+| [API Contract](contracts/openapi.yaml) | Canonical API specification |
 | [Project Plan](plan.md) | Original scope and implementation plan |
 
 ---
 
 <div align="center">
 
-**DASTAK · دستک**
+### دستک — ہر آواز کو اگلا قدم
 
-Helping people move from explaining a problem to taking an informed next step.
+**From explaining a problem to taking an informed next step.**
+
+[![Try Dastak](https://img.shields.io/badge/TRY_DASTAK-064E3B?style=for-the-badge)](https://dastak-web.onrender.com/login)
 
 </div>
